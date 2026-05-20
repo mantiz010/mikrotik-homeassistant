@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect MikroTik",
+        "description": "Connect to RouterOS REST or SwitchOS web data endpoints.",
+        "data": {
+          "host": "Router IP or hostname",
+          "username": "Username",
+          "password": "Password",
+          "port": "REST port",
+          "device_type": "Device type",
+          "use_ssl": "Use HTTPS",
+          "verify_ssl": "Verify SSL certificate"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the MikroTik device. Check IP, port, username/password, RouterOS www/www-ssl, or SwitchOS web access."
+    },
+    "abort": {
+      "already_configured": "This router is already configured."
+    }
+  }
+}
